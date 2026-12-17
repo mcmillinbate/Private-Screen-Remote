@@ -7,3 +7,6 @@ external/droidMirroring-mac/
 
 
 external/wifi-adb/
+
+# PSR build output (tools, decoded APK, signing key)
+.psr-build/
